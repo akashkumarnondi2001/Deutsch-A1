@@ -1,7 +1,7 @@
 # Deutsch A1 — German Language Notes & Vocabulary
 
 A structured repository of my **German (Deutsch A1)** study notes, essential grammar rules, everyday vocabulary lists, and practice exercises. Created as part of my language learning journey while pursuing my M.Sc. in Computer Science in Germany.
-
+q
 ---
 
 ### 📚 Contents & Topics Covered
